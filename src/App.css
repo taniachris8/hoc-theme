@@ -1,0 +1,52 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body.light {
+  background-color: white;
+}
+
+body.dark {
+  background-color: rgb(34, 34, 34);
+}
+
+button {
+  height: 40px;
+  border-radius: 7px;
+  padding: 10px;
+}
+
+.switch-btn {
+  cursor: pointer;
+  background-color: black;
+  color: white;
+  border: none;
+  margin-right: 10px;
+}
+
+.switch-btn.light:active {
+  outline: 1px solid black;
+  outline-offset: 2px;
+}
+
+.switch-btn.dark:active {
+  outline: 1px solid white;
+  outline-offset: 2px;
+}
+
+.themed-btn {
+  border: none;
+}
+
+.themed-btn.light {
+  background-color: rgb(211, 211, 211);
+  color: black;
+}
+
+.themed-btn.dark {
+  background-color: rgb(48, 48, 48);
+  color: white;
+}
