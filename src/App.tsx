@@ -10,14 +10,14 @@ function App() {
     setTheme((prev) => (prev === "light" ? "dark" : "light"));
   };
 
-    useEffect(() => {
-      document.body.className = theme;
-    }, [theme]);
+  useEffect(() => {
+    document.body.className = theme;
+  }, [theme]);
 
   return (
     <>
       <button
-        className={theme === "light" ? "switch-btn light" : "switch-btn dark"}
+        className={`switch-btn ${theme}`}
         onClick={handleClick}>{`Переключить тему (сейчас: ${theme})`}</button>
       <ThemedButton theme={theme} />
     </>

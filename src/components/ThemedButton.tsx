@@ -8,7 +8,7 @@ type ButtonProps = {
 export function Button({ theme }: ButtonProps) {
   return (
     <button
-      className={theme === "light" ? "themed-btn light" : "themed-btn dark"}>
+      className={`themed-btn ${theme}`}>
       Кнопка с темой
     </button>
   );
